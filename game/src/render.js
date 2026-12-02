@@ -37,6 +37,7 @@ export function createRenderer() {
     hintsLeft: $('hints-left'),
     feedback: $('feedback'),
     nextRow: $('next-row'),
+    tip: document.querySelector('.play-tip'),
     spliceLog: $('splice-log'),
     btnSplice: $('btn-splice'),
     btnKeep: $('btn-keep'),
@@ -87,7 +88,7 @@ export function createRenderer() {
     els.btnKeep.disabled = moved;
     els.btnHint.disabled = moved || state.hintsLeft <= 0;
     els.lastResult.textContent = state.hintText
-      ?? state.lastResult
+      ?? (state.feedback ? state.feedback.title : state.lastResult)
       ?? `Round ${state.roundIndex + 1} — ${wordA} + ${wordB}. Swap the tails, or keep them?`;
 
     // The cards carry the verdict colour after a move.
@@ -103,6 +104,9 @@ export function createRenderer() {
       }
     }
     drawFeedback(state);
+    // The tip lives below the fold once the feedback panel opens, so it
+    // rests while a move is being read and returns for the next round.
+    els.tip.classList.toggle('hidden', state.feedback !== null);
     // The running log of good splices, shown while a round is in
     // progress; hidden once the feedback panel takes that space.
     els.spliceLog.classList.toggle('hidden', state.feedback !== null);
