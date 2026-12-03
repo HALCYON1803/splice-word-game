@@ -1,5 +1,9 @@
 # SPLICE! — The Word-Splicing Workshop
 
+[![make.fun](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![rank](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/HALCYON1803/splice-word-game/rank.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![reward](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/HALCYON1803/splice-word-game/reward.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+
 A small, complete, original word game. You run a word workshop with
 **Pip the Splicer**, a chibi word-smith with big sparkling eyes and a
 pair of scissors. Your job: take two compound words apart and splice
